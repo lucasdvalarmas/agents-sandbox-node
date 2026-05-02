@@ -1,0 +1,22 @@
+{
+  "name": "agents-sandbox-node",
+  "version": "0.1.0",
+  "description": "Sandbox para agentes Dev del sistema multi-agente. NO producción.",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "jest",
+    "lint": "eslint src tests --max-warnings 0"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "supertest": "^7.0.0",
+    "eslint": "^8.57.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
